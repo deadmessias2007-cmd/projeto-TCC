@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agende seu Test Drive | Only Car</title>
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: linear-gradient(to right, #e5e5e5, #f7f7f7);
+      color: #222;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem 1rem;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 1rem;
+      font-size: 1.05rem;
+      text-decoration: none;
+      color: #4fc3f7;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: #4fc3f7;
+      color: #000;
+      transform: translateX(5px);
+    }
+    .main-content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #c0c0c0;
+      padding: 2rem;
+    }
+    .white-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 500px;
+         padding: 1rem 1rem;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .white-box h1 {
+      text-align: center;
+      color: #003366;
+      font-size: 1.9rem;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .white-box p {
+      text-align: center;
+      color: #555;
+      margin-bottom: 2rem;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    label {
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      outline: none;
+      background: #fafafa;
+      transition: border-color 0.3s, background 0.3s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #0056b3;
+      background: #fff;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    button {
+      background: linear-gradient(135deg, #0056b3, #0077e6);
+      color: white;
+      padding: 0.9rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 0.5rem;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 86, 179, 0.4);
+    }
+
+    button i {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i> Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i> Empresas</a>
+      <a href="veiculos.html"><i class="fas fa-car"></i> Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i> Customização</a>
+      <a href="testdrive.html" class="active"><i class="fas fa-calendar-check"></i> Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i> Suporte</a>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <section class="white-box">
+      <h1>Agende seu Test Drive</h1>
+      <p>Preencha o formulário abaixo e venha viver a experiência Only Car.</p>
+
+      <form action="salvar_testdrive.php" method="POST">
+        <div>
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+        </div>
+
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required />
+        </div>
+
+        <div>
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+        </div>
+
+        <div>
+          <label for="modelo">Modelo do veículo</label>
+          <select id="modelo" name="modelo" required>
+            <option value="">Selecione o modelo</option>
+            <optgroup label="BMW">
+              <option>BMW X1</option>
+              <option>BMW X3</option>
+              <option>BMW M4</option>
+              <option>BMW i8</option>
+            </optgroup>
+            <optgroup label="Volkswagen">
+              <option>Gol</option>
+              <option>Polo</option>
+              <option>T-Cross</option>
+              <option>Nivus</option>
+            </optgroup>
+            <optgroup label="Chevrolet">
+              <option>Onix</option>
+              <option>Tracker</option>
+              <option>S10</option>
+              <option>Spin</option>
+            </optgroup>
+            <optgroup label="Fiat">
+              <option>Argo</option>
+              <option>Cronos</option>
+              <option>Toro</option>
+              <option>500</option>
+            </optgroup>
+            <option>Outro modelo</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="data">Data desejada</label>
+          <input type="date" id="data" name="data" required />
+        </div>
+
+        <div>
+  <label for="estado">Estado</label>
+  <select id="estado" name="estado" required>
+    <option value="">Selecione o estado</option>
+    <option value="AC">Acre (AC)</option>
+    <option value="AL">Alagoas (AL)</option>
+    <option value="AP">Amapá (AP)</option>
+    <option value="AM">Amazonas (AM)</option>
+    <option value="BA">Bahia (BA)</option>
+    <option value="CE">Ceará (CE)</option>
+    <option value="DF">Distrito Federal (DF)</option>
+    <option value="ES">Espírito Santo (ES)</option>
+    <option value="GO">Goiás (GO)</option>
+    <option value="MA">Maranhão (MA)</option>
+    <option value="MT">Mato Grosso (MT)</option>
+    <option value="MS">Mato Grosso do Sul (MS)</option>
+    <option value="MG">Minas Gerais (MG)</option>
+    <option value="PA">Pará (PA)</option>
+    <option value="PB">Paraíba (PB)</option>
+    <option value="PR">Paraná (PR)</option>
+    <option value="PE">Pernambuco (PE)</option>
+    <option value="PI">Piauí (PI)</option>
+    <option value="RJ">Rio de Janeiro (RJ)</option>
+    <option value="RN">Rio Grande do Norte (RN)</option>
+    <option value="RS">Rio Grande do Sul (RS)</option>
+    <option value="RO">Rondônia (RO)</option>
+    <option value="RR">Roraima (RR)</option>
+    <option value="SC">Santa Catarina (SC)</option>
+    <option value="SP">São Paulo (SP)</option>
+    <option value="SE">Sergipe (SE)</option>
+    <option value="TO">Tocantins (TO)</option>
+  </select>
+</div>
+
+        <button type="submit"><i class="fas fa-paper-plane"></i> Enviar solicitação</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

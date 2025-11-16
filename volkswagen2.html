@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem 1rem;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar a,
+    .sidebar button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 1rem;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #4fc3f7;
+      background: none;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover,
+    .sidebar button:hover {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .sidebar a.active,
+    .sidebar button.active {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 8px;
+      overflow-y: auto;
+    }
+
+  .car-highlight {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 900px; 
+}
+
+    .car-image img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .car-info h2 {
+      color: #000;
+      margin-bottom: 0.5rem;
+    }
+
+    .car-info p {
+      color: #333;
+      margin-bottom: 1rem;
+    }
+
+    .btn-pedido {
+      background: #4fc3f7;
+      color: #000;
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn-pedido:hover {
+      background: #3cb6e0;
+    }
+
+    .logo-img {
+      width: 240px;
+      height: auto;
+      margin-bottom: 1px; 
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html" class="active"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="car-highlight">
+      <div class="car-image">
+        <img src="fotos/volk2.webp" alt="Carro em destaque">
+      </div>
+      <div class="car-info">
+        <h2>Volkswagen Polo</h2>
+        <p>O Volkswagen Polo possui duas opções principais de motorização: o 1.0 MPI aspirado de 84 cv (etanol) e o 1.0 TSI turbo de 116 cv (etanol). As transmissões incluem câmbio manual de 5 marchas ou automático de 6 velocidades. </p>
+        <button class="btn-pedido"
+onclick="window.location='pedido.php?modelo=Volkswagen%20Polo&marca=Volkswagen&imagem=fotos/volk2.webp&descricao=O%20Volkswagen%20Polo%20é%20um%20hatch%20moderno%20com%20boa%20tecnologia%2C%20conforto%20e%20excelente%20desempenho%20no%20dia%20a%20dia.'">
+  <i class="fas fa-shopping-cart"></i> Fazer Pedido
+</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem 1rem;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar a,
+    .sidebar button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 1rem;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #4fc3f7;
+      background: none;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover,
+    .sidebar button:hover {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .sidebar a.active,
+    .sidebar button.active {
+      background: #4fc3f7;
+      color: #000;
+    }
+    .main-content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      background: #c0c0c0;
+      border-radius: 8px;
+    }
+
+    .logo-container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3rem 4rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .logo-container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    .logo-img {
+      width: 180px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .site-title {
+      font-size: 2.5rem;
+      color: white;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .welcome-text {
+      font-size: 1.2rem;
+      color: #fff;
+      max-width: 500px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+    .logo-img {
+  width: 240px;
+  height: auto;
+  margin-bottom: 1px; 
+}
+  </style>
+</head>
+
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html" class="active"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="logo-container">
+      <img src="fotos/logo.png" alt="Logo Only Car" class="logo-img">
+      <h1 class="site-title">Only Car</h1>
+      <p class="welcome-text">
+        Seja bem-vindo ao site mais prático de compra e revenda de veículos.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

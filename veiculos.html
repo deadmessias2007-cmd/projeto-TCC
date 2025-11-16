@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcas de Veículos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+    }
+
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      padding: 2rem 1rem;
+      justify-content: space-between;
+      box-shadow: 4px 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .sidebar h2 {
+      margin-bottom: 2rem;
+      text-align: center;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      color: #4fc3f7;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #4fc3f7;
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      background: none;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: #4fc3f7;
+      color: #000;
+      transform: translateX(5px);
+    }
+
+    .sidebar a.active {
+      background: #4fc3f7;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 2.5rem;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      border-radius: 20px 0 0 20px;
+      box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.05);
+      overflow-y: auto;
+    }
+
+    .main-content h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      position: relative;
+    }
+
+    .main-content h1::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    .button-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .square-button {
+      width: 160px;
+      height: 160px;
+      background: #fdfdfd;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: #222;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+    }
+
+    .square-button img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      margin-bottom: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .square-button:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      border-color: #4fc3f7;
+      color: #000;
+    }
+
+    .square-button:hover img {
+      transform: scale(1.1);
+    }
+
+    .square-button span {
+      font-size: 1rem;
+      text-transform: capitalize;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html" class="active"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+       <a href="testdrive.html"><i class="fas fa-calendar-check"></i> Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <h1>Melhores Marcas</h1>
+
+    <div class="button-container">
+      <a href="fiat.html" class="square-button">
+        <img src="fotos/fiat-logo-2.png" alt="Fiat">
+        <span>Fiat</span>
+      </a>
+      <a href="volkswagen.html" class="square-button">
+        <img src="fotos/volkswagen-new-logo-png_seeklogo-259537.png" alt="Volkswagen">
+        <span>Volkswagen</span>
+      </a>
+      <a href="chevrolet.html" class="square-button">
+        <img src="fotos/Chevrolet-Logo.png" alt="Chevrolet">
+        <span>Chevrolet</span>
+      </a>
+      <a href="bmw.html" class="square-button">
+        <img src="fotos/logo bmw.png" alt="BMW">
+        <span>BMW</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

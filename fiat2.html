@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem 1rem;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar a,
+    .sidebar button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 1rem;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #4fc3f7;
+      background: none;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover,
+    .sidebar button:hover {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .sidebar a.active,
+    .sidebar button.active {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 8px;
+      overflow-y: auto;
+    }
+
+    .car-highlight {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 900px; 
+}
+
+    .car-image img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .car-info h2 {
+      color: #000;
+      margin-bottom: 0.5rem;
+    }
+
+    .car-info p {
+      color: #333;
+      margin-bottom: 1rem;
+    }
+
+    .btn-pedido {
+      background: #4fc3f7;
+      color: #000;
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn-pedido:hover {
+      background: #3cb6e0;
+    }
+
+    .logo-img {
+      width: 240px;
+      height: auto;
+      margin-bottom: 1px; 
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html" class="active"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="car-highlight">
+      <div class="car-image">
+        <img src="fotos/fiat2.png" alt="Carro em destaque">
+      </div>
+      <div class="car-info">
+        <h2>Fiat Cronos</h2>
+        <p>O Fiat Cronos é um sedã compacto lançado em 2018, conhecido pelo amplo porta-malas de 525 litros e espaço interno para a categoria. motorização (1.0 e 1.3, principalmente), câmbio (manual ou CVT automático) e tecnologia, como central multimídia.</p>
+        <button class="btn-pedido"
+onclick="window.location='pedido.php?modelo=Fiat%20Cronos&marca=Fiat&imagem=fotos/fiat2.png&descricao=O%20Fiat%20Cronos%20é%20um%20sedã%20compacto%20com%20ótimo%20porta-malas%2C%20bom%20conforto%20e%20excelente%20custo-benefício.'">
+  <i class="fas fa-shopping-cart"></i> Fazer Pedido
+</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

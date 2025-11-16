@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      padding: 2rem 1rem;
+      justify-content: space-between;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 2rem;
+      text-align: center;
+      color: #4fc3f7;
+    }
+
+    .sidebar a, .sidebar button {
+      text-decoration: none;
+      color: #4fc3f7;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover, .sidebar button:hover {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .sidebar a.active {
+      background: #4fc3f7;
+      color: #000;
+    }
+    h1, h2 {
+      color: #000;
+      margin-bottom: 1rem;
+    }
+
+    .image-grid {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .image-box {
+      width: 100px;
+      height: 100px;
+      background: #e0e0e0;
+      border: 2px solid #333;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .image-box:hover {
+      transform: scale(1.05);
+      border-color: #4fc3f7;
+    }
+
+    .image-box.selected {
+      border: 3px solid #4fc3f7;
+      box-shadow: 0 0 10px #4fc3f7;
+    }
+    .image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white; 
+}
+
+.image-box[style*="background-color: #ffffff"],
+.image-box[style*="background-color:#ffffff"] ,
+.image-box[style*="background-color: #F5F5DC"],
+.image-box[style*="background-color:#F5F5DC"] {
+  color: black;
+}
+    .main-content {
+      flex: 1;
+      padding: 2rem;
+      overflow-y: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html" class="active"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+  <h1>Opções de customização:</h1>
+
+  <form action="salvar_customizacao.php" method="POST">
+
+    <h2>Cores do veículo:</h2>
+    <div class="image-grid" data-type="cor_veiculo">
+      <div class="image-box" data-value="preto" style="background-color: #000;">preto</div>  
+      <div class="image-box" data-value="cinza" style="background-color: #808080;">cinza</div> 
+      <div class="image-box" data-value="branco" style="background-color: #ffffff;">branco</div> 
+      <div class="image-box" data-value="vermelho" style="background-color: #b00000;">vermelho</div> 
+    </div>
+
+    <input type="hidden" name="cor_veiculo" id="cor_veiculo">
+
+    <h2>Calota:</h2>
+    <div class="image-grid" data-type="calota">
+      <div class="image-box" data-value="calota1" style="background-image: url('fotos/calota1.png');"></div>
+      <div class="image-box" data-value="calota2" style="background-image: url('fotos/calota2.png');"></div>
+      <div class="image-box" data-value="calota4" style="background-image: url('fotos/calota4.png');"></div>
+      <div class="image-box" data-value="calota3" style="background-image: url('fotos/calota3.png');"></div>
+    </div>
+
+    <input type="hidden" name="calota" id="calota">
+
+    <h2>Cores do banco:</h2>
+    <div class="image-grid" data-type="cor_banco">
+      <div class="image-box" data-value="preto" style="background-color:#000;">preto</div>
+      <div class="image-box" data-value="cinza" style="background-color:#808080;">cinza</div>
+      <div class="image-box" data-value="bege" style="background-color:#F5F5DC;">bege</div>
+      <div class="image-box" data-value="marrom" style="background-color:burlywood;">marrom</div>
+    </div>
+
+    <input type="hidden" name="cor_banco" id="cor_banco">
+
+    <br><br>
+    <button type="submit" style="
+      padding: 12px 20px; 
+      background:#4fc3f7; 
+      color:#000; 
+      border:none; 
+      border-radius:10px; 
+      font-weight:bold; 
+      cursor:pointer;">
+      Salvar Customização
+    </button>
+  </form>
+</div>
+
+<script>
+  const boxes = document.querySelectorAll('.image-box');
+
+  boxes.forEach(box => {
+    box.addEventListener('click', () => {
+      const parent = box.parentElement;
+      const type = parent.getAttribute('data-type');
+
+      parent.querySelectorAll('.image-box').forEach(b => b.classList.remove('selected'));
+      box.classList.add('selected');
+
+      document.getElementById(type).value = box.getAttribute('data-value');
+    });
+  });
+</script>

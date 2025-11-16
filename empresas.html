@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empresas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: #101010;
+      color: #fff;
+    }
+    .sidebar {
+      width: 220px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      padding: 2rem 1rem;
+      justify-content: space-between;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 2rem;
+      text-align: center;
+      color: #4fc3f7;
+      font-weight: 600;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #4fc3f7;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.05rem;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: #4fc3f7;
+      color: #000;
+    }
+
+    .sidebar a.active {
+      background: #4fc3f7;
+      color: #000;
+    }
+    .main-content {
+      flex: 1;
+      padding: 2rem;
+      background: white;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .empresa {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      background: white;
+      border-left: 5px solid #4fc3f7;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+      padding: 1rem 1.2rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.3s ease;
+    }
+
+    .empresa:hover {
+      transform: translateY(-4px);
+      border-color: #00bfff;
+      box-shadow: 0 6px 15px rgba(79, 195, 247, 0.3);
+    }
+
+    .empresa img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px;
+    }
+
+    .empresa div {
+      flex: 1;
+    }
+
+    .empresa h2 {
+      color: #4fc3f7;
+      font-size: 1.3rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .empresa p {
+      color: black;
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+      line-height: 1.4;
+    }
+
+    .empresa a {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      background: #4fc3f7;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.9rem;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .empresa a:hover {
+      background: #00bfff;
+      transform: scale(1.05);
+      color: #000;
+    }
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 1rem;
+      }
+
+      .main-content {
+        padding: 1rem;
+      }
+
+      .empresa {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .empresa img {
+        width: 90px;
+        height: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html" class="active"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="empresa">
+      <img src="fotos/fiat-logo-2.png" alt="Fiat">
+      <div>
+        <h2>Fiat</h2>
+        <p>A Fiat é uma das maiores fabricantes de automóveis italianas, fundada em 1899 e reconhecida pela inovação e design compacto.</p>
+        <a href="https://www.fiat.com.br" target="_blank">Visitar site oficial</a>
+      </div>
+    </div>
+
+    <div class="empresa">
+      <img src="fotos/Chevrolet-Logo.png" alt="Chevrolet">
+      <div>
+        <h2>Chevrolet</h2>
+        <p>Fundada em 1911, a Chevrolet é sinônimo de força e tradição americana, produzindo veículos robustos e modernos.</p>
+        <a href="https://www.chevrolet.com.br" target="_blank">Visitar site oficial</a>
+      </div>
+    </div>
+
+    <div class="empresa">
+      <img src="fotos/volk1.png" alt="Volkswagen">
+      <div>
+        <h2>Volkswagen</h2>
+        <p>A Volkswagen é uma montadora alemã criada em 1937, famosa por seu lema “carro do povo” e pela engenharia de precisão.</p>
+        <a href="https://www.vw.com.br" target="_blank">Visitar site oficial</a>
+      </div>
+    </div>
+
+    <div class="empresa">
+      <img src="fotos/logo bmw.png" alt="BMW">
+      <div>
+        <h2>BMW</h2>
+        <p>A BMW é uma das marcas mais prestigiadas do mundo, representando luxo, desempenho e tecnologia desde 1916.</p>
+        <a href="https://www.bmw.com.br" target="_blank">Visitar site oficial</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

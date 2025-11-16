@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelos BMW</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+    }
+
+    .sidebar {
+      width: 230px;
+      background: #000;
+      color: #4fc3f7;
+      display: flex;
+      flex-direction: column;
+      padding: 2rem 1rem;
+      justify-content: space-between;
+      box-shadow: 4px 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .sidebar h2 {
+      margin-bottom: 2rem;
+      text-align: center;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      color: #4fc3f7;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #4fc3f7;
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      background: none;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: #4fc3f7;
+      color: #000;
+      transform: translateX(5px);
+    }
+
+    .sidebar a.active {
+      background: #4fc3f7;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 3rem 2rem;
+      background: linear-gradient(180deg, #ffffff, #f8faff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      border-radius: 20px 0 0 20px;
+      box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.05);
+      overflow-y: auto;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .main-content h1 {
+      font-size: 2.2rem;
+      color: #222;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-align: center;
+      position: relative;
+    }
+
+    .main-content h1::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #4fc3f7;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .main-content p {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 2.5rem;
+      text-align: center;
+      max-width: 700px;
+    }
+
+    .cars-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding-bottom: 2rem;
+    }
+
+    .car-button {
+      width: 210px;
+      height: 230px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: #222;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .car-button::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(79,195,247,0.2), transparent);
+      transition: all 0.6s;
+    }
+
+    .car-button:hover::before {
+      left: 100%;
+    }
+
+    .car-button img {
+      width: 130px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .car-button span {
+      font-size: 1rem;
+      text-transform: capitalize;
+      text-align: center;
+    }
+
+    .car-button:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+      border-color: #4fc3f7;
+      color: #000;
+    }
+
+    .car-button:hover img {
+      transform: scale(1.1);
+    }
+
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="menu-links">
+      <h2>Menu</h2>
+      <a href="telainicial.html"><i class="fas fa-home"></i>Início</a>
+      <a href="empresas.html"><i class="fas fa-building"></i>Empresas</a>
+      <a href="veiculos.html"><i class="fas fa-car"></i>Veículos</a>
+      <a href="customização.html"><i class="fas fa-paint-brush"></i>Customização</a>
+      <a href="testdrive.html"><i class="fas fa-calendar-check"></i>Teste Drive</a>
+      <a href="suporte.html"><i class="fas fa-headset"></i>Suporte</a>
+    </div>
+  </div>
+  <div class="main-content">
+    <h1>Modelos BMW</h1>
+    <p>Explore os principais modelos da BMW disponíveis no Brasil. Clique sobre o carro desejado para ver mais detalhes e informações exclusivas.</p>
+
+    <div class="cars-container">
+      <a href="bmw1.html" class="car-button">
+        <img src="fotos/bmw1.png" alt="BMW X1 sDrive20i GP">
+        <span>BMW X1 sDrive20i GP</span>
+      </a>
+
+      <a href="bmw2.html" class="car-button">
+        <img src="fotos/bmw3.png" alt="BMW X3">
+        <span>BMW X3</span>
+      </a>
+
+      <a href="bmw3.html" class="car-button">
+        <img src="fotos/bmw4.png" alt="BMW M4">
+        <span>BMW M4</span>
+      </a>
+
+      <a href="bmw4.html" class="car-button">
+        <img src="fotos/bmw5.png" alt="BMW i8">
+        <span>BMW i8</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
